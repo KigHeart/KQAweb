@@ -4,7 +4,10 @@ A responsive, static website for Kapsabet Quantum Devices (KQD), presenting its 
 
 ## Structure
 
-- `index.html` — page content and semantic structure
+- `index.html` — homepage and company overview
+- `research.html` — research themes and technical foundations
+- `devices.html` — quantum device families and performance considerations
+- `machinery.html` — fabrication, ultrafast and metrology machine architectures
 - `styles.css` — responsive visual system and layouts
 - `script.js` — mobile navigation and current-year footer
 - `logo.svg` / `favicon.svg` — vector identity mark
